@@ -29,6 +29,7 @@ def build_token_vocab(text: str) -> tuple[dict, dict]:
     """Build token→id and id→token dicts from whitespace-split text."""
     # TODO: split text on whitespace, deduplicate preserving order, assign
     #       integer ids starting at 0, return (token_to_id, id_to_token)
+    # From mandeep 
     clean_text = text.translate(str.maketrans("", "", string.punctuation))
     tokens = clean_text.split()
 
